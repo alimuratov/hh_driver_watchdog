@@ -1,0 +1,5 @@
+<launch>
+	<node pkg="driver_watchdog" type="driver_watchdog" name="driver_watchdog" output="screen">
+		<rosparam command="load" file="$(find driver_watchdog)/config/watchdog_params.yaml" />
+	</node>
+</launch>

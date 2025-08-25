@@ -1,0 +1,14 @@
+camera_topic: "/left_camera/image"
+lidar_topic: "/livox/lidar"
+imu_topic: "/livox/imu"
+gps_topic: "/gps/fix"
+offset_topic: /average_offset
+camera_min_freq: 5.0
+camera_max_freq: 20.0
+lidar_min_freq: 5.0
+lidar_max_freq: 20.0
+imu_min_freq: 100.0
+imu_max_freq: 300.0
+gps_min_freq: 0.1
+gps_max_freq: 1000.0
+offset_threshold: 10000000.0 # Set your desired threshold here (e.g., 25.5 m)

@@ -1,0 +1,9 @@
+camera_topic: "/left_camera/image"
+lidar_topic: "/livox/lidar"
+imu_topic: "/livox/imu"
+camera_min_freq: 5.0
+camera_max_freq: 20.0
+lidar_min_freq: 5.0
+lidar_max_freq: 20.0
+imu_min_freq: 100.0
+imu_max_freq: 300.0
